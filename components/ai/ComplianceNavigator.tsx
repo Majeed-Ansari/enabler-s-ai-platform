@@ -29,7 +29,10 @@ const ComplianceNavigator = () => {
   };
 
   return (
-    <section className="py-32 px-6 relative overflow-hidden">
+    <section
+      id="ai"
+      className="py-32 px-6 relative overflow-hidden"
+    >
 
       {/* Glow */}
       <div className="absolute top-0 left-0 w-96 h-96 bg-purple-500/10 blur-[120px]" />

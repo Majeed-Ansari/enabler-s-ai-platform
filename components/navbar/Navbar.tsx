@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
+import Image from "next/image";
 import { useState } from "react";
 
 const Navbar = () => {
@@ -20,19 +21,38 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
 
         {/* Logo */}
-        <div className="text-2xl font-bold tracking-wider bg-gradient-to-r from-purple-400 to-orange-400 bg-clip-text text-transparent">
-          Enabler-S
+        <div className="flex items-center gap-3">
+
+            <Image
+                src="/logo.png"
+                alt="Enabler-S"
+                width={45}
+                height={45}
+                className="object-contain"
+            />
+
+            <div className="text-2xl font-bold tracking-wider bg-gradient-to-r from-purple-400 to-orange-400 bg-clip-text text-transparent">
+                Enabler-S
+            </div>
+
         </div>
 
         {/* Desktop Menu */}
-        <div className="hidden lg:flex items-center gap-8 text-sm text-gray-300">
+        <div className="hidden lg:flex items-center gap-10 text-sm text-gray-300">
 
-          <Link href="/">Home</Link>
-          <Link href="/">Ecosystem</Link>
-          <Link href="/">Solutions</Link>
-          <Link href="/">Global</Link>
-          <Link href="/">AI</Link>
-          <Link href="/">Leadership</Link>
+            <a href="/">Home</a>
+
+            <a href="#ecosystem">
+                Ecosystem
+            </a>
+
+            <a href="#ai">
+                AI
+            </a>
+
+            <a href="#contact">
+                Contact
+            </a>
 
         </div>
 

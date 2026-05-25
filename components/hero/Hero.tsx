@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 const Hero = () => {
   return (
-    <section className="min-h-screen flex items-center justify-center relative overflow-hidden">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden px-6 pt-40">
 
       {/* Background Glow */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(168,85,247,0.15),transparent_40%)]" />
@@ -30,7 +30,7 @@ const Hero = () => {
           Global Business Execution Ecosystem
         </p>
 
-        {/* Updated Responsive Heading */}
+        {/* Responsive Heading */}
         <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold leading-tight max-w-6xl">
           The Future Of <br />
           Global Business Execution
@@ -42,20 +42,28 @@ const Hero = () => {
           globally with intelligence, governance and execution.
         </p>
 
-        {/* Updated Responsive Buttons */}
+        {/* Hero Buttons */}
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-5">
 
-          <button className="bg-gradient-to-r from-purple-600 to-orange-500 px-8 py-4 rounded-full font-semibold hover:scale-105 transition">
+          {/* Ecosystem Button */}
+          <a
+            href="#ecosystem"
+            className="bg-gradient-to-r from-purple-600 to-orange-500 px-8 py-4 rounded-full font-semibold hover:scale-105 transition"
+          >
             Explore Ecosystem
-          </button>
+          </a>
 
-          <button className="border border-white/20 px-8 py-4 rounded-full hover:bg-white/10 transition">
+          {/* AI Navigator Button */}
+          <a
+            href="#ai"
+            className="border border-white/20 px-8 py-4 rounded-full hover:bg-white/10 transition"
+          >
             AI Compliance Navigator
-          </button>
+          </a>
 
         </div>
 
-        {/* Updated Responsive Stats Grid */}
+        {/* Stats Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-20">
 
           <div className="bg-white/5 border border-white/10 rounded-3xl p-6 backdrop-blur-xl">

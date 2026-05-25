@@ -2,7 +2,10 @@
 
 const ContactForm = () => {
   return (
-    <form className="space-y-6">
+    <form
+      id="contact"
+      className="space-y-6"
+    >
 
       {/* Updated Responsive Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
